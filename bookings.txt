@@ -1,0 +1,8 @@
+Reservation ID: 1, Customer: Diya, Room: 101
+Reservation ID: 2, Customer: Ravi, Room: 102
+Reservation ID: 3, Customer: Sangeeta, Room: 103
+Reservation ID: 1, Customer: Diya, Room: 51
+Reservation ID: 1, Customer: Diya, Room: 1
+Reservation ID: 2, Customer: Diya, Room: 51
+Reservation ID: 1, Customer: Diya, Room: 1
+Reservation ID: 2, Customer: Sangeeta, Room: 101
